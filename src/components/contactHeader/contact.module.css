@@ -1,0 +1,16 @@
+.title {
+    font-weight: 800;
+    font-size: 48px;
+}
+
+.contactheader {
+    max-width: 1100px;
+    margin: 6rem auto ;
+}
+
+.contactheader p {
+    width: 87%;
+    margin-top: 10px;
+    font-weight: 600;
+    font-size: 16px;
+}
