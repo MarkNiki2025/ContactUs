@@ -1,0 +1,32 @@
+.short_button {
+    min-width: 220px;
+    background-color: black;
+    color: white;
+    padding: 18px 10px;
+    font-size: 16px ;
+    justify-content: center;
+    display: flex;
+    border-radius: 5px;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    max-height: 3rem;
+    margin: 0 2rem 1rem 0;
+}
+
+
+.outline {
+    display: flex;
+    background-color: transparent;
+    border: 2px solid black;
+    color: black;
+    max-height: 3rem;
+    min-width: 472px;
+    cursor: pointer;
+    margin-bottom: 3rem;
+    padding: 18px 10px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+
