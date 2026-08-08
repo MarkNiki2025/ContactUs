@@ -1,32 +1,58 @@
 .short_button {
-    min-width: 220px;
-    background-color: black;
-    color: white;
-    padding: 18px 10px;
-    font-size: 16px ;
-    justify-content: center;
-    display: flex;
-    border-radius: 5px;
-    align-items: center;
-    gap: 8px;
-    cursor: pointer;
-    max-height: 3rem;
-    margin: 0 2rem 1rem 0;
+  display: flex;
+  min-width: 220px;
+  max-height: 3rem;
+  margin: 0 2rem 1rem 0;
+  padding: 18px 10px;
+  border-radius: 5px;
+  background-color: black;
+  color: white;
+  font-size: 16px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
 }
-
 
 .outline {
-    display: flex;
-    background-color: transparent;
-    border: 2px solid black;
-    color: black;
-    max-height: 3rem;
-    min-width: 472px;
-    cursor: pointer;
-    margin-bottom: 3rem;
-    padding: 18px 10px;
-    justify-content: center;
-    align-items: center;
-    border-radius: 5px;
+  display: flex;
+  min-width: 472px;
+  max-height: 3rem;
+  margin-bottom: 3rem;
+  padding: 18px 10px;
+  border: 2px solid black;
+  border-radius: 5px;
+  background-color: transparent;
+  color: black;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
 }
 
+@media (max-width: 768px) {
+  .short_button {
+    min-width: 350px;
+    width: 100%;
+    margin: 0 0 1rem 0;
+  }
+
+  .outline {
+    min-width: 0;
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px){
+  .short_button {
+    min-width: 180px;
+    width: auto;
+    margin: 0 1rem 1rem 0;
+  }
+
+  .outline {
+    min-width: 406px;
+    width: auto;
+    margin-bottom: 1.5rem;
+  }
+}
