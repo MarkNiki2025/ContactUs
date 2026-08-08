@@ -1,3 +1,4 @@
+
 import styles from './button.module.css'
 
 function Button({ text, outLine, icon, ...rest }) {
@@ -5,7 +6,7 @@ function Button({ text, outLine, icon, ...rest }) {
     <button 
     {...rest}
     className={outLine ? styles.outline : styles.short_button}>
-        <img src={icon} alt={text} />
+        <img src={icon}  />
         {text}
     </button>
   )

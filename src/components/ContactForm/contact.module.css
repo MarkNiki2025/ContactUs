@@ -1,70 +1,59 @@
-.contactForm {
-    display: flex;
-    justify-content: space-between;
-}
-
-.buttonContainerTop {
-    display: flex;
-    max-height: 3rem;
-    margin-bottom: 0.8rem;
-}
-
-.formWithiutImg {
-    display: flex;
-    flex-direction: column;
-    position: relative;
-    left: 8rem;
-    top: 2rem;
-    justify-content: center;
-}
-
-.buttonSubmit {
-    display: flex;
-    width: 100%;
-    justify-content:flex-end;
-    padding: 1rem;
-    position: relative;
-    right: 1.5rem;
-}
-
-.form {
-    width: 80%;
-    display: flex;
-    flex-direction: column;
-    max-height: 350px;
-    gap: 20px;
-    justify-content: center;
-}
-
-.form_control label {
-  font-size: 14px;
-    top: -8px;
-  left: 12px;
-  position: absolute;
-  background-color: white;
-  font-weight: 800;
-  padding: 0 10px;
-}
-
-.form_control input {
-  height: 40px;
-  padding: 0 8px;
-  width: 100%;
-}
-.form_control textarea {
-  padding: 8px;
-  width: 100%;
-  resize: none;
-}
-
-.form_control {
-    width: 100%;
-    position: relative;
-    left: 1.5rem;
-}
 
 .form_control input:focus,
 .form_control textarea:focus {
   border-color: black; 
   outline: none;
+}
+
+.contactForm {
+  display: flex;
+  justify-content: space-between;
+  max-width: 80%;;
+}
+
+.buttonContainerTop {
+  display: flex;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.contact_form form {
+  display: flex;
+  gap: 20px;
+  padding-bottom: 20px;
+  flex-direction: column;
+}
+.form_control {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  position: relative;
+}
+.form_control input {
+  height: 40px;
+  padding: 0 8px;
+  width: 90%;
+}
+.form_control textarea {
+  padding: 8px;
+  width: 90%;
+  resize: none;
+}
+
+.form_control label {
+  font-size: 14px;
+  position: absolute;
+  top: -12px;
+  left: 10px;
+  background-color: white;
+  padding: 0 10px;
+}
+
+.buttonSubmit {
+  display: flex;
+  justify-content: flex-end;
+  
 }
