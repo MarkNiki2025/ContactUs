@@ -7,7 +7,6 @@
 
 .contactForm {
   display: flex;
-  justify-content: space-between;
   max-width: 80%;;
 }
 
@@ -56,4 +55,81 @@
   display: flex;
   justify-content: flex-end;
   
+}
+
+.wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+@media (max-width: 768px) {
+  .contactForm {
+  min-width: 100%;
+  flex-direction: column;
+  min-height: 0;
+  display: flex;  
+  }
+
+  .buttonContainerTop {
+  display: flex;
+  flex-direction: column;
+  }
+
+  .form_control input,
+  .form_control textarea {
+  width: 100%;
+  box-sizing: border-box;
+  } 
+
+  .wrapper {
+  min-width: 100%;
+  display: flex;
+  align-items: stretch;
+  flex-direction: column;
+  justify-content: center;
+  }
+
+  .imgGirl img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  display: block; 
+  position: relative;
+  left: 5%;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .contactForm {
+    max-width: 95%;
+  }
+
+  .wrapper {
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .buttonContainerTop {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .form_control input,
+  .form_control textarea {
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 14px;
+  }
+
+  .form_control input {
+    height: 36px;
+  }
+
+  .imgGirl {
+    max-width: 150px;
+    margin-top: 1.5rem;
+    position: relative;
+    right: 60%;
+  }
 }

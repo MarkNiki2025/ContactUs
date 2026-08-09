@@ -23,6 +23,7 @@ function ContactForm() {
     }
     return (
         <section className={styles.contactForm}>
+            <div className={styles.wrapper}>
             <div className={styles.formWithoutImg}>
             <div>
             <div className={styles.buttonContainerTop}>
@@ -53,8 +54,11 @@ function ContactForm() {
             <p key={index}>{message.name}: {message.text}</p>
         ))}
         </div>
-        </div>
+        </div >
+            <div  className={styles.imgGirl}>
             <img src="/images/girl.svg" alt="Girl" />
+            </div>
+            </div>
         </section>
         
     )

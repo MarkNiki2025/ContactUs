@@ -1,16 +1,44 @@
 .title {
     font-weight: 800;
-    font-size: 48px;
+font-size: 48px;
 }
 
 .contactheader {
-    max-width: 1100px;
-    margin: 4rem auto ;
+max-width: 1100px;
+margin: 4rem auto ;
 }
 
 .contactheader p {
-    width: 87%;
-    margin-top: 10px;
-    font-weight: 600;
-    font-size: 16px;    
+width: 87%;
+margin-top: 10px;
+font-weight: 600;
+font-size: 16px;    
+}
+
+@media (max-width: 768px) {
+.contactheader {
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+  }
+
+.contactheader p {
+width: 87%;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .contactheader {
+    max-width: 90%;
+    margin: 3rem auto;
+  }
+
+  .title {
+    font-size: 40px;
+  }
+
+  .contactheader p {
+    width: 100%;
+  }
 }
