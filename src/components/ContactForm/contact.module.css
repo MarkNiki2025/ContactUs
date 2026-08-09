@@ -93,7 +93,7 @@
 }
   }
 
-@media (min-width: 769px) and (max-width: 1024px) {
+/* @media (min-width: 769px) and (max-width: 1024px) {
   .contactForm {
     max-width: 90%;
     flex-direction: row;
@@ -121,4 +121,4 @@
     max-width: 350px;
   }
 
-}
+} */
