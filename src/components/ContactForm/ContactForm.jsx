@@ -54,13 +54,12 @@ function ContactForm() {
             <p key={index}>{message.name}: {message.text}</p>
         ))}
         </div>
-        </div >
+        </div>
             <div  className={styles.imgGirl}>
             <img src="/images/girl.svg" alt="Girl" />
             </div>
             </div>
         </section>
-        
     )
 }
 
